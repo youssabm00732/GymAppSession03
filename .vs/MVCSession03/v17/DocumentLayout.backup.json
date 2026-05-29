@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.bll\\services\\classes\\memberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|solutionrelative:gymsystem.bll\\services\\classes\\memberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.bll\\services\\interfaces\\imemberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|solutionrelative:gymsystem.bll\\services\\interfaces\\imemberservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.dal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|solutionrelative:gymsystem.dal\\repositories\\classes\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F06782B4-C7F1-4D27-8FE5-F8F3A8E2557A}|MVCSession03\\MVCSession03.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\mvcsession03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F06782B4-C7F1-4D27-8FE5-F8F3A8E2557A}|MVCSession03\\MVCSession03.csproj|solutionrelative:mvcsession03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.bll\\veiwmodels\\memberveiwmodels\\membertoupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1109EA2-02AF-4D56-925B-ECE6D40B5697}|GymSystem.BLL\\GymSystem.BLL.csproj|solutionrelative:gymsystem.bll\\veiwmodels\\memberveiwmodels\\membertoupdateviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "GymSystem.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "RelativeToolTip": "GymSystem.DAL\\Repositories\\Classes\\GenericRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:33:37.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MemberServices.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\Services\\Classes\\MemberServices.cs",
+              "RelativeDocumentMoniker": "GymSystem.BLL\\Services\\Classes\\MemberServices.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\Services\\Classes\\MemberServices.cs",
+              "RelativeToolTip": "GymSystem.BLL\\Services\\Classes\\MemberServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwNIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:59:35.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IMemberServices.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\Services\\Interfaces\\IMemberServices.cs",
+              "RelativeDocumentMoniker": "GymSystem.BLL\\Services\\Interfaces\\IMemberServices.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\Services\\Interfaces\\IMemberServices.cs",
+              "RelativeToolTip": "GymSystem.BLL\\Services\\Interfaces\\IMemberServices.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABoAAAB0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:18:58.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MemberToUpdateViewModel.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\VeiwModels\\MemberVeiwModels\\MemberToUpdateViewModel.cs",
+              "RelativeDocumentMoniker": "GymSystem.BLL\\VeiwModels\\MemberVeiwModels\\MemberToUpdateViewModel.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.BLL\\VeiwModels\\MemberVeiwModels\\MemberToUpdateViewModel.cs",
+              "RelativeToolTip": "GymSystem.BLL\\VeiwModels\\MemberVeiwModels\\MemberToUpdateViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:08:36.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\MVCSession03\\Program.cs",
+              "RelativeDocumentMoniker": "MVCSession03\\Program.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\MVCSession03\\Program.cs",
+              "RelativeToolTip": "MVCSession03\\Program.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwJkBAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:53:31.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

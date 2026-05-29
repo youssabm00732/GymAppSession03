@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F06782B4-C7F1-4D27-8FE5-F8F3A8E2557A}|MVCSession03\\MVCSession03.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\mvcsession03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F06782B4-C7F1-4D27-8FE5-F8F3A8E2557A}|MVCSession03\\MVCSession03.csproj|solutionrelative:mvcsession03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.dal\\repositories\\classes\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|solutionrelative:gymsystem.dal\\repositories\\classes\\memberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|d:\\routetasks\\mvc\\session03\\mvcsession03\\gymsystem.dal\\repositories\\classes\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF08D77F-1630-4541-ADCD-F4866E714BCD}|GymSystem.DAL\\GymSystem.DAL.csproj|solutionrelative:gymsystem.dal\\repositories\\classes\\planrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlanRepository.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\PlanRepository.cs",
+              "RelativeDocumentMoniker": "GymSystem.DAL\\Repositories\\Classes\\PlanRepository.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\PlanRepository.cs",
+              "RelativeToolTip": "GymSystem.DAL\\Repositories\\Classes\\PlanRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T09:50:37.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MemberRepository.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\MemberRepository.cs",
+              "RelativeDocumentMoniker": "GymSystem.DAL\\Repositories\\Classes\\MemberRepository.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\GymSystem.DAL\\Repositories\\Classes\\MemberRepository.cs",
+              "RelativeToolTip": "GymSystem.DAL\\Repositories\\Classes\\MemberRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T09:48:15.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\MVCSession03\\Program.cs",
+              "RelativeDocumentMoniker": "MVCSession03\\Program.cs",
+              "ToolTip": "D:\\RouteTasks\\MVC\\Session03\\MVCSession03\\MVCSession03\\Program.cs",
+              "RelativeToolTip": "MVCSession03\\Program.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAQwHkBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:53:31.638Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
